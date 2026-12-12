@@ -1,15 +1,43 @@
-.page__content {
+/* .page__content {
   font-size: 0.7em;
 }
 
 .page__title {
-  font-size: 1.2em; /* keep title larger */
+  font-size: 1.2em;
 }
 
 .author__name {
-  font-size: 1.6em; /* keep your name normal */
+  font-size: 1.6em;
 }
 
 .masthead__menu-item {
     font-size: 0.7em;
+} */
+
+
+@import "minimal-mistakes";
+
+/* Reduce overall webpage font size */
+html {
+    font-size: 14px;
+}
+
+/* Main content */
+.page__content {
+    font-size: 0.95em;
+}
+
+/* Navigation bar */
+.masthead__menu-item {
+    font-size: 0.9em;
+}
+
+/* Page headings */
+.page__title {
+    font-size: 1.5em;
+}
+
+/* Your name in sidebar */
+.author__name {
+    font-size: 1.6em;
 }
