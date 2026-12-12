@@ -24,8 +24,8 @@ While exploring Linux network stack, I examined software kernel-bypass framework
 ## Academics
 - **PhD in Computer Science and Engineering**<br>_2023 - Present_ &#124; <br>[Indian Institute of Technology, Bombay](https://www.iitb.ac.in/)
 - **MTech in Computer Science and Engineering**<br>_2018 - 2020_ &#124; <br>[PDPM IIITDM, Jabalpur](https://www.iiitdmj.ac.in/)
-- **MCA in Computer Science and Applications**<br>_2013 - 2016_ &#124; <br>[Aligarh Muslim University, Aligarh](https://www.amu.ac.in/)
-- **BSc(Hons.) in Statistics**<br>_2010 - 2013_ &#124; <br>[Aligarh Muslim University, Aligarh](https://www.amu.ac.in/)
+<!--- **MCA in Computer Science and Applications**<br>_2013 - 2016_ &#124; <br>[Aligarh Muslim University, Aligarh](https://www.amu.ac.in/)
+- **BSc(Hons.) in Statistics**<br>_2010 - 2013_ &#124; <br>[Aligarh Muslim University, Aligarh](https://www.amu.ac.in/)-->
 
 ## News
 - **Sept 2026** - Invited to give a talk on our work [Toasty](https://dl.acm.org/doi/abs/10.1145/3779212.3790235) as part of the computer systems talk series [SysTalks@2026](https://www.cse.iitb.ac.in/~biswa/systalksind.html).
