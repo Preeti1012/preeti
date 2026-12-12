@@ -19,7 +19,7 @@ During my PhD seminar, I explored the programmability of the Linux network stack
     Seminar Report
 </a>
 
-##[Report](https://github.com/Preeti1012/preeti/blob/master/_data/22D0376_Seminar_Report.pdf). 
+#[Report](https://github.com/Preeti1012/preeti/blob/master/_data/22D0376_Seminar_Report.pdf). 
 
 While exploring Linux network stack, I examined software kernel-bypass frameworks such as AF_XDP and hardware optimizations like DDIO (Data Direct I/O). In my work [Toasty](https://dl.acm.org/doi/abs/10.1145/3779212.3790235), we addressed the well-known leaky DMA issue in DDIO limitation by designing a cache-aware buffer management strategy that adapts to traffic dynamics, improving both performance and robustness, available in the [repository](https://github.com/networkedsystemsIITB/toasty).
 
