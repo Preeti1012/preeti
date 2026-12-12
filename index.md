@@ -11,7 +11,7 @@ permalink: /
 #   - title: "Another Title"
 #     text: "More text here."
 ---
-Hi, I am a PhD student in the [Computer Science and Engineering Department](https://www.cse.iitb.ac.in/) at the Indian Institute of Technology Bombay, advised by [Prof. Mythili Vutukuru](https://www.cse.iitb.ac.in/~mythili/). I am a member of the [Synerg Lab](https://www.cse.iitb.ac.in/synerg/), where my research focuses on the intersection of systems, networking, and systems for machine learning.
+Hi, I am a PhD student in the [Computer Science and Engineering Department](https://www.cse.iitb.ac.in/) at the Indian Institute of Technology Bombay, working under the guidance of [Prof. Mythili Vutukuru](https://www.cse.iitb.ac.in/~mythili/). I am a member of [Synerg Lab](https://www.cse.iitb.ac.in/synerg/), where my research focuses on the intersection of systems, networking, and systems for machine learning.
 
 Recently, I have been focusing on modern LLM serving systems such as [vLLM](https://github.com/vllm-project/vllm) and [SGLang](https://github.com/sgl-project/sglang), aiming to understand and mitigate performance bottlenecks in real-world inference workloads. My ongoing research explores new design opportunities in scheduling, memory offloading, and network-level optimizations to enable efficient large-scale AI inference. 
 
