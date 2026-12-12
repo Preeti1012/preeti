@@ -13,7 +13,9 @@ permalink: /
 ---
 I am a PhD student in the [Computer Science and Engineering Department](https://www.cse.iitb.ac.in/) at Indian Institute of Technology Bombay, advised by [Prof. Mythili Vutukuru](https://www.cse.iitb.ac.in/~mythili/). I am a member of the [Synerg Lab](https://www.cse.iitb.ac.in/synerg/), where my research focuses on the intersection of systems, networking, and systems for machine learning.
 
-Recently, I have been focusing on modern LLM serving systems such as [vLLM](https://github.com/vllm-project/vllm) and [SGLang](https://github.com/sgl-project/sglang), aiming to understand and mitigate performance bottlenecks in real-world inference workloads. My ongoing research explores new design opportunities in scheduling, memory offloading, and network-level optimizations to enable efficient large-scale AI inference. While exploring inference systems, we developed a prefix-aware scheduler that uses reinforcement learning (RL) to learn the optimal trade-off between batch size and prefix homogeneity [Feather](https://dl.acm.org/doi/10.1145/3828523.3857087), [repository](https://github.com/networkedsystemsIITB/Feather). More recently, I am exploring Mixture-of-Experts serving systems, focusing on expert-aware request batching and scheduling, while profiling performance on the vLLM platform.
+Recently, I have been focusing on modern LLM serving systems such as [vLLM](https://github.com/vllm-project/vllm) and [SGLang](https://github.com/sgl-project/sglang), aiming to understand and mitigate performance bottlenecks in real-world inference workloads. My ongoing research explores new design opportunities in scheduling, memory offloading, and network-level optimizations to enable efficient large-scale AI inference. 
+
+While exploring inference systems, we developed a prefix-aware scheduler that uses reinforcement learning (RL) to learn the optimal trade-off between batch size and prefix homogeneity [Feather](https://dl.acm.org/doi/10.1145/3828523.3857087), [repository](https://github.com/networkedsystemsIITB/Feather). More recently, I am exploring Mixture-of-Experts serving systems, focusing on expert-aware request batching and scheduling, while profiling performance on the vLLM platform.
 
 During my PhD seminar, I explored the programmability of the Linux network stack, which plays a pivotal role in granting developers the ability to modify, extend, and optimize networking behaviors within the Linux operating system. I reviewed several research works showcasing the possibility of programmability at different levels of Linux Operating System <a href="preeti_Seminar_Report.pdf" target="_blank" rel="noopener noreferrer">
     Seminar Report
@@ -24,8 +26,6 @@ While exploring Linux network stack, I examined software kernel-bypass framework
 ## Academics
 - **PhD in Computer Science and Engineering**<br>_2023 - Present_ &#124; <br>[Indian Institute of Technology, Bombay](https://www.iitb.ac.in/)
 - **MTech in Computer Science and Engineering**<br>_2018 - 2020_ &#124; <br>[PDPM IIITDM, Jabalpur](https://www.iiitdmj.ac.in/)
-<!--- **MCA in Computer Science and Applications**<br>_2013 - 2016_ &#124; <br>[Aligarh Muslim University, Aligarh](https://www.amu.ac.in/)-->
-<!--- **BSc(Hons.) in Statistics**<br>_2010 - 2013_ &#124; <br>[Aligarh Muslim University, Aligarh](https://www.amu.ac.in/)-->
 
 ## News
 - **Sept 2026** - Invited to give a talk on our work [Toasty](https://dl.acm.org/doi/abs/10.1145/3779212.3790235) as part of the computer systems talk series [SysTalks@2026](https://www.cse.iitb.ac.in/~biswa/systalksind.html).
