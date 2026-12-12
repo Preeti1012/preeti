@@ -15,7 +15,11 @@ I am a PhD student in the [Computer Science and Engineering Department](https://
 
 Recently, I have been focusing on modern LLM serving systems such as [vLLM](https://github.com/vllm-project/vllm) and [SGLang](https://github.com/sgl-project/sglang), aiming to understand and mitigate performance bottlenecks in real-world inference workloads. My ongoing research explores new design opportunities in scheduling, memory offloading, and network-level optimizations to enable efficient large-scale AI inference. While exploring inference systems, we developed a prefix-aware scheduler that uses reinforcement learning (RL) to learn the optimal trade-off between batch size and prefix homogeneity [Feather](https://dl.acm.org/doi/10.1145/3828523.3857087), [repository](https://github.com/networkedsystemsIITB/Feather). More recently, I am exploring Mixture-of-Experts serving systems, focusing on expert-aware request batching and scheduling, while profiling performance on the vLLM platform.
 
-During my PhD seminar, I explored the programmability of the Linux network stack, which plays a pivotal role in granting developers the ability to modify, extend, and optimize networking behaviors within the Linux operating system. I reviewed several research works showcasing the possibility of programmability at different levels of Linux Operating System [Report](https://github.com/Preeti1012/preeti/blob/master/_data/22D0376_Seminar_Report.pdf). 
+During my PhD seminar, I explored the programmability of the Linux network stack, which plays a pivotal role in granting developers the ability to modify, extend, and optimize networking behaviors within the Linux operating system. I reviewed several research works showcasing the possibility of programmability at different levels of Linux Operating System <a href="preeti_Seminar_Report.pdf" target="_blank" rel="noopener noreferrer">
+    Seminar Report
+</a>
+
+##[Report](https://github.com/Preeti1012/preeti/blob/master/_data/22D0376_Seminar_Report.pdf). 
 
 While exploring Linux network stack, I examined software kernel-bypass frameworks such as AF_XDP and hardware optimizations like DDIO (Data Direct I/O). In my work [Toasty](https://dl.acm.org/doi/abs/10.1145/3779212.3790235), we addressed the well-known leaky DMA issue in DDIO limitation by designing a cache-aware buffer management strategy that adapts to traffic dynamics, improving both performance and robustness, available in the [repository](https://github.com/networkedsystemsIITB/toasty).
 
