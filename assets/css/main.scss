@@ -1,11 +1,23 @@
+html {
+    font-size: 14px;
+}
+
+body {
+    font-size: 0.7em;
+}
+
 .page__content {
-  font-size: 0.9em;
+  font-size: 0.7em;
 }
 
 .page__title {
-  font-size: 1.6em; /* keep title larger */
+  font-size: 1.2em; /* keep title larger */
 }
 
 .author__name {
-  font-size: 1.2em; /* keep your name normal */
+  font-size: 1.6em; /* keep your name normal */
+}
+
+.masthead__menu-item {
+    font-size: 0.7em;
 }
